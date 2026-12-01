@@ -5,23 +5,23 @@ This is my API that manage data on the different characters I have created for d
 
 ## list of endpoints
 
-- https://rpg-character-library-api.onrender.com/characters
+- https://rpg-character-library-api.vercel.app/characters
     - gets a list of all characters
-- https://rpg-character-library-api.onrender.com/characters/:character
+- https://rpg-character-library-api.vercel.app/characters/:character
     - gets info on a specific character
     - list of characters
         - Brandr Svensson
         - Talos Wavebreaker
-- https://rpg-character-library-api.onrender.com/systems
+- https://rpg-character-library-api.vercel.app/systems
     - a list of all RPG systems curently registerd in the system
-- https://rpg-character-library-api.onrender.com/systems/:system
+- https://rpg-character-library-api.vercel.app/systems/:system
     - get a list of all characters that were used with the specific system
     - list of systems
         - The dark eye
         - Pathfinder
-- https://rpg-character-library-api.onrender.com/gallery
+- https://rpg-character-library-api.vercel.app/gallery
     - get a list of all images
-- https://rpg-character-library-api.onrender.com/gallery/:character
+- https://rpg-character-library-api.vercel.app/gallery/:character
     - get a list of all images featuring the specific character
-- https://rpg-character-library-api.onrender.com/downloads
+- https://rpg-character-library-api.vercel.app/downloads
     - get a list of all files for downloading
